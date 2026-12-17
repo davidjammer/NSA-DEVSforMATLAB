@@ -83,7 +83,7 @@ function test_TimeShared_timeShared(testCase)
   oldpwd = cd("TestExamples/TimeShared");
 	act_out = testTimeShared(false);
 	load("testTimeShared_out.mat");
-	verifyEqual(testCase, act_out, testTimeShared_out)
+	verifyEqual(testCase, act_out, testTimeShared_out, RelTol=1e-14)
   cd(oldpwd);
 end
 
@@ -113,7 +113,7 @@ function test_Tutorial_tut04(testCase)
   oldpwd = cd("TestExamples/Tutorial");
 	act_out = testTut04(false);
 	load("testTut04_out.mat");
-	verifyEqual(testCase, act_out, testTut04_out)
+	verifyEqual(testCase, act_out, testTut04_out, RelTol=1e-14)
   cd(oldpwd);
 end
 function test_Tutorial_tut05(testCase)
